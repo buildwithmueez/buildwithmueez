@@ -25,5 +25,5 @@ More at [buildwithmueez.com/portfolio](https://www.buildwithmueez.com/portfolio)
 
 ### Work with me
 
-Fixed-price jobs from $79, hourly at $45, or monthly plans from $299 (white-label for agencies).
+Fixed-price jobs from $79, hourly at $45, or monthly plans from $299.
 [See prices](https://www.buildwithmueez.com/pricing) · [Book a 15-min call](https://cal.com/buildwithmueez) · [LinkedIn](https://www.linkedin.com/in/buildwithmueez)
