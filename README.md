@@ -7,7 +7,11 @@ Most of that work is the unglamorous part: row-level security, webhooks that arr
 ### Open source
 
 - [**n8n-http-inspector**](https://github.com/buildwithmueez/n8n-http-inspector): Chrome extension that shows n8n's server-side HTTP calls inside the editor. TypeScript, Manifest V3.
+- [**supabase-rls-check**](https://github.com/buildwithmueez/supabase-rls-check): finds the Supabase tables a signed-out visitor can read, from migrations or live. Node, no dependencies.
+- [**supabase-stripe-webhook**](https://github.com/buildwithmueez/supabase-stripe-webhook): Stripe subscriptions for Supabase that survive duplicate, late and out-of-order events. TypeScript, Postgres.
+- [**ghl-conversation-export**](https://github.com/buildwithmueez/ghl-conversation-export): exports every GoHighLevel conversation to CSV or JSON. Node, no dependencies.
 - [**Indeed scraper API**](https://github.com/buildwithmueez/Indeed-Python-Scrape-with-Flask-API-Integration): Scrapy behind a Flask API, with each crawl in its own process. Python, MySQL.
+- [**magicmirror-flip-dashboard**](https://github.com/buildwithmueez/magicmirror-flip-dashboard): an old laptop turned into a flip clock that also shows my server and solar inverter. JavaScript.
 
 ### Client work
 
